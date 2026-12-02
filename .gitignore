@@ -1,0 +1,27 @@
+# Local Python / Anaconda environments and application state
+.venv/
+venv/
+.conda/
+anaconda_projects/
+__pycache__/
+*.py[cod]
+
+# Notebook autosaves
+.ipynb_checkpoints/
+
+# Generated data: notebooks regenerate the CSV from the original Excel workbook
+data/raw/*.csv
+data/processed/
+
+# Local configuration and runtime files
+.env
+.env.*
+!.env.example
+.jupyter/
+.sparkStaging/
+spark-warehouse/
+metastore_db/
+derby.log
+*.log
+Thumbs.db
+.DS_Store
