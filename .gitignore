@@ -25,3 +25,7 @@ derby.log
 *.log
 Thumbs.db
 .DS_Store
+
+# Generated streaming state and Hadoop write-test artifacts
+streaming/checkpoints/
+outputs/hadoop_test_*/
